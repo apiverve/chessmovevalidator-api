@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/chessmovevalidator?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [move] (required) - Chess move in algebraic notation
+/// * [move] (required) - Chess move in SAN (Nf3, exd5, O-O, e8=Q) or long algebraic (Ng1-f3, e2-e4); move numbers and !? annotations are ignored
 class ChessmovevalidatorClient {
   final String apiKey;
   final String baseUrl;
