@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/chessmovevalidator",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "description": "Chess Move Validator verifies algebraic chess notation and identifies move types including castling, captures, checks, and promotions.",
   "main": "index.js",
   "types": "index.d.ts",
@@ -41,7 +41,7 @@
     "dotenv": "^16.4.7"
   },
   "dependencies": {
-    "axios": "1.13.2",
+    "axios": "^1.21.1",
     "form-data": "^4.0.1"
   }
 }
