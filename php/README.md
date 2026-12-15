@@ -76,7 +76,13 @@ $client = new Client(
     "capture": false,
     "check": false,
     "checkmate": false,
-    "promotion": false
+    "promotion": false,
+    "normalized": "Nf3",
+    "notation": "san",
+    "reason": null,
+    "possiblePieces": [
+      "N"
+    ]
   }
 }
 ```
