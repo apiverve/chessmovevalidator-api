@@ -64,6 +64,10 @@ class ChessmovevalidatorData {
   bool? check;
   bool? checkmate;
   bool? promotion;
+  String? normalized;
+  String? notation;
+  dynamic reason;
+  List<String>? possiblePieces;
 
   ChessmovevalidatorData({
     this.move,
@@ -74,6 +78,10 @@ class ChessmovevalidatorData {
     this.check,
     this.checkmate,
     this.promotion,
+    this.normalized,
+    this.notation,
+    this.reason,
+    this.possiblePieces,
   });
 
   factory ChessmovevalidatorData.fromJson(Map<String, dynamic> json) => ChessmovevalidatorData(
@@ -85,6 +93,10 @@ class ChessmovevalidatorData {
       check: json['check'],
       checkmate: json['checkmate'],
       promotion: json['promotion'],
+      normalized: json['normalized'],
+      notation: json['notation'],
+      reason: json['reason'],
+      possiblePieces: (json['possiblePieces'] as List?)?.cast<String>(),
     );
 }
 

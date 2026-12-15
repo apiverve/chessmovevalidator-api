@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_chessmovevalidator: ^1.2.7
+  apiverve_chessmovevalidator: ^1.2.8
 ```
 
 Then run:
@@ -59,7 +59,13 @@ void main() async {
     "capture": false,
     "check": false,
     "checkmate": false,
-    "promotion": false
+    "promotion": false,
+    "normalized": "Nf3",
+    "notation": "san",
+    "reason": null,
+    "possiblePieces": [
+      "N"
+    ]
   }
 }
 ```
