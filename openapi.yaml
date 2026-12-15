@@ -28,8 +28,9 @@ paths:
             type: string
           required: true
           description: >-
-            Chess move in SAN (Nf3, exd5, O-O, e8=Q) or long algebraic (Ng1-f3,
-            e2-e4); move numbers and !? annotations are ignored
+            Chess move in SAN (Nf3, exd5, O-O, e8=Q), long algebraic (Ng1-f3,
+            e2-e4) or UCI (g1f3, e7e8q); move numbers and !? annotations are
+            ignored
           example: Nf3
       responses:
         '200':
@@ -60,6 +61,11 @@ paths:
                   check: false
                   checkmate: false
                   promotion: false
+                  normalized: Nf3
+                  notation: san
+                  reason: null
+                  possiblePieces:
+                    - 'N'
         '401':
           description: Your request was not authorized, or your API Key was invalid
         '404':
