@@ -55,6 +55,18 @@ namespace APIVerve.API.ChessMoveValidator
 
         [JsonProperty("promotion")]
         public bool? Promotion { get; set; }
+
+        [JsonProperty("normalized")]
+        public string Normalized { get; set; }
+
+        [JsonProperty("notation")]
+        public string Notation { get; set; }
+
+        [JsonProperty("reason")]
+        public object Reason { get; set; }
+
+        [JsonProperty("possiblePieces")]
+        public string[] PossiblePieces { get; set; }
     }
 
     public partial class Premium
